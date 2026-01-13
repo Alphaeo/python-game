@@ -1,0 +1,40 @@
+{
+    "Map/SizeTest": {
+        "height": 4300,
+        "width": 2
+    },
+    "activeFile": "",
+    "expandedProjectPaths": [
+    ],
+    "fileStates": {
+        "forest.tmx": {
+            "scale": 0.41146874999999994,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 799.5746943115366,
+                "y": 800.7898534214326
+            }
+        },
+        "village.tmx": {
+            "expandedObjectLayers": [
+                2
+            ],
+            "scale": 0.33,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 1072.7272727272727,
+                "y": 13.63636363636374
+            }
+        }
+    },
+    "last.imagePath": "C:/Users/Admin/game/assets/tilesets",
+    "map.height": 50,
+    "map.lastUsedFormat": "tmx",
+    "map.width": 50,
+    "openFiles": [
+    ],
+    "project": "village.tiled-project",
+    "recentFiles": [
+    ],
+    "tileset.lastUsedFormat": "tsx"
+}
